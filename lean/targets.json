@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-113519-9C5E-ElevenCyclePreservesWienerIndexAtEveryVertex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3f15d2c022617554a7215c711d5bd219e5478cc0b2e3891caec009a1bf08b2ae",
+      "source": {
+        "revision": "d37e5687b5f88d19d00c39613dcee6e32fa6c940",
+        "path": "README.md",
+        "sha256": "ce463a32a3a35243831e411507f218d8772f422cee1be843b4db744a8f9601ee",
+        "authors": [
+          "Ľubomír Šoltés"
+        ],
+        "locator": "Page 1, Section 1, the eleven-cycle example",
+        "prior_credit": "Ľubomír Šoltés posed the problem and supplied the eleven-cycle example in 1991. Andrey A. Dobrynin records both in the selected edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "The cycle on eleven vertices is connected. Deleting any vertex gives a connected graph with the same Wiener index.",
+          "title": "The eleven-cycle preserves its Wiener index after each vertex deletion",
+          "value": "The equality supplies a concrete example for the general classification."
+        },
+        "zh": {
+          "statement": "十一顶点圈是连通的。删去任意顶点后，所得图仍然连通，维纳指数也相同。",
+          "title": "十一顶点圈删除任意顶点后保持维纳指数",
+          "value": "该等式为一般分类题提供一个具体例子。"
+        }
+      }
+    }
+  }
 }
