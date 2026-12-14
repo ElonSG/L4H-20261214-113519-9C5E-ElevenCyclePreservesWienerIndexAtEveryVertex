@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3f15d2c022617554a7215c711d5bd219e5478cc0b2e3891caec009a1bf08b2ae",
-      "source": {
-        "revision": "d37e5687b5f88d19d00c39613dcee6e32fa6c940",
-        "path": "README.md",
-        "sha256": "ce463a32a3a35243831e411507f218d8772f422cee1be843b4db744a8f9601ee",
-        "authors": [
-          "Ľubomír Šoltés"
-        ],
-        "locator": "Page 1, Section 1, the eleven-cycle example",
-        "prior_credit": "Ľubomír Šoltés posed the problem and supplied the eleven-cycle example in 1991. Andrey A. Dobrynin records both in the selected edition."
-      },
       "reading": {
         "en": {
           "statement": "The cycle on eleven vertices is connected. Deleting any vertex gives a connected graph with the same Wiener index.",
@@ -35,7 +23,43 @@
           "title": "十一顶点圈删除任意顶点后保持维纳指数",
           "value": "该等式为一般分类题提供一个具体例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The full deletion and the empty deletion are both included when the claim quantifies subsets. Positive size restrictions are indicated in the target.",
+        "correspondence": {
+          "conclusion": "The cycle on eleven vertices is connected. Deleting any vertex gives a connected graph with the same Wiener index.",
+          "correspondence": "The equality supplies a concrete example for the general classification.",
+          "definitions": "Graph distance uses the shortest walk length. The symmetric ordered-pair sum is twice the Wiener index. Finite vertex labels specify the graph or induced subgraph in the claim.",
+          "hypotheses": "All graphs are finite, simple and undirected. A deletion gives the induced graph on the remaining vertices. Distances are taken within the stated connected graph.",
+          "reviewer": "site-review-cgcMr--IR_IdGw7dxFj0OpDZwXWHTR_2ca2ZNYWsyOM",
+          "scope": "Page 1, Section 1, the eleven-cycle example",
+          "source_statement": "example"
+        },
+        "dependencies": "Mathlib finite simple graphs, graph distance, graph isomorphism, finite types and sums.",
+        "domains": "Finite simple graphs and integer or natural-number parameters.",
+        "evidence": {
+          "audit_sha256": "62c902526bcc4a7ae28c1cda8a657ba6be043fe9453c8dd7558ae48ad94bee37",
+          "owner_pull_request": 1,
+          "proposal_sha256": "82007dacc06b890c4bbd3222c82944dadd9ce0a5c7c98b4a6e154fd90d9d1d72"
+        },
+        "nonvacuity": "The eleven-cycle gives a known instance of the deletion property. The smallest displayed constructed graph has forty-one vertices.",
+        "preparer": "site-publication-d37e5687b5f88d19d00c39613dcee6e32fa6c940",
+        "reviewer": "site-review-cgcMr--IR_IdGw7dxFj0OpDZwXWHTR_2ca2ZNYWsyOM",
+        "source_sha256": "ce463a32a3a35243831e411507f218d8772f422cee1be843b4db744a8f9601ee",
+        "target_digest": "3f15d2c022617554a7215c711d5bd219e5478cc0b2e3891caec009a1bf08b2ae"
+      },
+      "source": {
+        "authors": [
+          "Ľubomír Šoltés"
+        ],
+        "locator": "Page 1, Section 1, the eleven-cycle example",
+        "path": "README.md",
+        "prior_credit": "Ľubomír Šoltés posed the problem and supplied the eleven-cycle example in 1991. Andrey A. Dobrynin records both in the selected edition.",
+        "revision": "d37e5687b5f88d19d00c39613dcee6e32fa6c940",
+        "sha256": "ce463a32a3a35243831e411507f218d8772f422cee1be843b4db744a8f9601ee"
+      },
+      "state": "ready",
+      "target_digest": "3f15d2c022617554a7215c711d5bd219e5478cc0b2e3891caec009a1bf08b2ae"
     }
   }
 }
