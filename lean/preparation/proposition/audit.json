@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "十一圈每点距离和三十，删任意一点所得路径的无序距离和为一百六十五",
+      "clause": "source-claim",
+      "conclusion": "要求所有删除后仍连通且距离和保持原值，不只比较一个删点",
+      "definitions": "十一圈用 cycleGraph 表示，二倍 Wiener 指数按全体有序顶点对求和",
+      "dependencies": "需要 Mathlib 的循环图和诱导距离。旋转保证删点对象相互同构",
+      "hypotheses": "无需附加条件，因为该圈和删点所得的十顶点路径都连通",
+      "nonvacuity": "独立广度优先计算一例得到指数一百六十五，轮转自同构覆盖其余删点",
+      "quantifiers": "命题只针对十一顶点的圈，要求每一个顶点删除都满足性质",
+      "scope_and_credit": "第一页把例子归于 Šoltés 的原文。这里只检查该例，不作为唯一性证明",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "82007dacc06b890c4bbd3222c82944dadd9ce0a5c7c98b4a6e154fd90d9d1d72",
+  "repository": "lean4human/L4H-20261214-113519-9C5E-ElevenCyclePreservesWienerIndexAtEveryVertex",
+  "reviewer_operation": "site-review-cgcMr--IR_IdGw7dxFj0OpDZwXWHTR_2ca2ZNYWsyOM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "命题只针对十一顶点的圈，要求每一个顶点删除都满足性质。十一圈用 cycleGraph 表示，二倍 Wiener 指数按全体有序顶点对求和。无需附加条件，因为该圈和删点所得的十顶点路径都连通。要求所有删除后仍连通且距离和保持原值，不只比较一个删点。十一圈每点距离和三十，删任意一点所得路径的无序距离和为一百六十五。独立广度优先计算一例得到指数一百六十五，轮转自同构覆盖其余删点。需要 Mathlib 的循环图和诱导距离。旋转保证删点对象相互同构。第一页把例子归于 Šoltés 的原文。这里只检查该例，不作为唯一性证明",
+  "source_digest": "ce463a32a3a35243831e411507f218d8772f422cee1be843b4db744a8f9601ee",
+  "target_id": "proposition"
+}
